@@ -12,7 +12,7 @@
   "author": "Luciano Mammino and Mario Casciaro",
   "license": "MIT",
   "dependencies": {
-    "fastify": "^5.12.4",
+    "fastify": "^5.12.6",
     "sqlite": "^5.1.1",
     "sqlite3": "^6.0.1"
   },
