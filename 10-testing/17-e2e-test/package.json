@@ -14,7 +14,7 @@
   "devDependencies": {
     "@playwright/test": "^1.63.0",
     "@types/node": "^22.20.3",
-    "testcontainers": "^12.1.0",
+    "testcontainers": "^12.2.3",
     "typescript": "^7.0.2"
   }
 }
