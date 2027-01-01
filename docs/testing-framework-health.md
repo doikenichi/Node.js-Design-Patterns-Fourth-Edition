@@ -8,7 +8,7 @@ Raw daily measurements live in `docs/testing-framework-health.csv`. This Markdow
 
 The repository demonstrates a broad educational Node.js testing story through chapter examples, but it still lacks a single repo-wide test entry point and CI gate. The examples under `10-testing/` cover the built-in runner, mocking, coverage, concurrency, integration tests, and Playwright; root `npm test` continues to run Biome linting only.
 
-- Overall score: 73/100 on 2026-12-31 (unchanged from 2026-12-11)
+- Overall score: 73/100 on 2027-01-01 (unchanged from 2026-12-31)
 - Validation: `node --test 10-testing/02-first-test-with-runner/calculateBasketTotal.test.js` -> passed (2 tests)
 
 ## Three-Month Trend
@@ -44,6 +44,7 @@ The repository demonstrates a broad educational Node.js testing story through ch
 | 2026-12-09 | 73 | unchanged since 2026-12-08 | The representative built-in `node:test` example passes both tests; root scripts and CI remain lint-only, with no shared test suite or coverage threshold. |
 | 2026-12-11 | 73 | unchanged since 2026-12-09 | The representative built-in `node:test` example passes both tests; root scripts and CI remain lint-only, with no shared test suite or coverage threshold. |
 | 2026-12-31 | 73 | unchanged since 2026-12-11 | The representative built-in `node:test` example passes both tests; root scripts and CI remain lint-only, with no shared test suite or coverage threshold. |
+| 2027-01-01 | 73 | unchanged since 2026-12-31 | The representative built-in `node:test` example passes both tests; root scripts and CI remain lint-only, with no shared test suite or coverage threshold. |
 
 ## Category Observations
 
@@ -63,7 +64,7 @@ The repository demonstrates a broad educational Node.js testing story through ch
 
 ## Latest Daily Analysis
 
-- Date: 2026-12-31
+- Date: 2027-01-01
 - Overall score: 73/100
 - Validation command: `node --test 10-testing/02-first-test-with-runner/calculateBasketTotal.test.js`
 - Validation result: passed (2 tests)
@@ -81,4 +82,4 @@ The repository demonstrates a broad educational Node.js testing story through ch
 - The score is based on chapter examples and repository configuration rather than a full application test suite.
 - `.github/workflows/node.yml` runs only root `npm test`, which is lint-only; the separate health workflow generates this report and is not a test gate.
 - Validation used one representative passing chapter example rather than all example folders; Playwright has separate application and browser prerequisites and was not used for this narrow validation.
-- Analysis includes CSV dates on or after 2026-09-30, the rolling three-calendar-month cutoff for this 2026-12-31 run; older raw CSV rows are retained.
+- Analysis includes CSV dates on or after 2026-10-01, the rolling three-calendar-month cutoff for this 2027-01-01 run; older raw CSV rows are retained.
